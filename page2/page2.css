@@ -1,0 +1,314 @@
+*{
+    margin:0;
+    padding-top:0;
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body
+{
+    margin:0;
+    padding-top: 80px;
+}
+
+header
+{
+
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #ffffff;
+    height: 80px;
+    width: 100%;
+    align-items: center;
+    
+    position: fixed;
+    top:0;
+    left:0;
+    z-index: 1;
+    box-shadow: 0px 4px 12px 10px rgba(0, 0, 0, .05);;
+}
+
+#home
+{
+    height: 40px;
+    width: 53px;
+}
+
+.logo-container
+{
+    margin-left: 2%;
+}
+
+.icons
+{
+    margin-right: 10%;
+}
+
+#nav-bar
+{
+    display: flex;
+    /* min-width: 800px; */
+    width: 50%;
+    justify-content: space-evenly;
+}
+
+#nav-bar a
+{
+    color: black;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    font-weight: 700;
+    padding: 24px 0px;
+    border-bottom: 4px solid white;;
+}
+
+#nav-bar a:hover
+{
+    border-bottom: 4px solid #f54e77;
+    /* color: #f54e77; */
+    /* transform: scale(1.1);
+    transition: all 0.2s; */
+
+}
+
+#nav-bar a sup
+{
+    color: #ff3f6c;
+    text-transform: uppercase;
+}
+
+.search-bar
+{
+    min-width: 200px;
+    width: 20%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f6;
+    border-radius: 10px;
+    
+}
+
+.search-icon
+{
+    background-color: #f5f5f6;
+    height: 20px;
+    padding: 10px;
+    box-sizing: content-box;
+    color: #696e79;
+    font-weight: 400;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.search-input
+{
+    background-color: #f5f5f6;
+    color: #696e79;
+    flex-grow: 1;
+    height: 40px;
+    width: 80%;
+    border: 0;
+    border-radius: 0px 10px 10px 0px;
+}
+
+.search-input:focus
+{
+    outline: 0;
+}
+
+.icons
+{
+    display: flex;
+    width:200px;
+    justify-content: space-evenly;
+    margin:3%;
+   
+}
+
+.icon-container
+{
+    display: flex;
+    align-items: center;
+    flex-direction:column;
+    justify-content: space-between;
+    cursor: pointer;
+    text-decoration: none;
+    color: black;
+}
+
+.cart-icon-container
+{
+    text-decoration: none;
+    position: relative;
+    /* color: black; */
+}
+
+.icon-container:hover
+{
+    color: #f54e77;
+    /* transform: scale(1.2);
+    transition: all 0.2s; */
+}
+
+.cart-count
+{
+  position: absolute;
+  z-index: 1;
+  top: -7px;
+  right: -8px;
+  font-size: 12px;
+  background-color: #ff3e6c;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.js-cart-count
+{
+  visibility: hidden;
+}
+
+/*main*/
+
+.all-items
+{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  margin-top: 30px;
+  width: 100%;
+}
+
+.item-container
+{
+  margin: 10px;
+  width: 235px;
+  height: 400px;
+}
+
+.product-image
+{
+  width: 100%;
+  height: 70%;
+}
+
+.rating
+{
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.brand
+{
+  margin-top: 5px;
+  font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.product-name
+{
+  color: #535766;
+    font-size: 14px;
+    line-height: 1;
+    margin-bottom: 0;
+    margin-top: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 400;
+}
+
+.c-price
+{
+    font-size: 14px;
+    font-weight: 700;
+    color: #282c3f;
+}
+
+.d-price
+{
+  text-decoration: line-through;
+    color: #7e818c;
+    font-weight: 400;
+    margin-left: 5px;
+    font-size: 12px;
+}
+
+.discount
+{
+    color: #ff905a;
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.add-button
+{
+  cursor: pointer;
+  margin-top:5px;
+  background-color: #ff3e6c;
+    color: white;
+    border: 0;
+    width: 100%;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.add-button:hover
+{
+  background-color: #e693a7;
+  transition: all 0.2s;
+}
+
+
+
+/* footer */
+
+.footer-container
+{
+    padding: 30px 0 40px 0;
+    background-color: #FAFBFC;
+    display:flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.footer-coloumn
+{
+    display:flex;
+    flex-direction: column;
+    margin: 35px;
+}
+
+.footer-coloumn h4
+{
+    padding-bottom: 10px;
+    font-size: 15px;
+}
+
+.footer-coloumn a
+{
+    text-decoration: none;
+    color: grey;
+    text-transform: lowercase;
+    font-size: 15px;
+}
+
+.khatam
+{
+    text-align: center;
+    padding: 30px;
+    color: grey;
+}

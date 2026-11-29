@@ -1,0 +1,296 @@
+*{
+    margin:0;
+    padding-top:0;
+    font-family: Figtree-Regular, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body
+{
+    margin:0;
+    padding-top: 80px;
+}
+
+header
+{
+
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #ffffff;
+    height: 80px;
+    width: 100%;
+    align-items: center;
+    
+    position: fixed;
+    top:0;
+    left:0;
+    z-index: 1;
+    box-shadow: 0px 4px 12px 10px rgba(0, 0, 0, .05);;
+}
+
+#home
+{
+    height: 40px;
+    width: 53px;
+}
+
+.logo-container
+{
+    margin-left: 2%;
+}
+
+.icons
+{
+    margin-right: 10%;
+}
+
+#nav-bar
+{
+    display: flex;
+    /* min-width: 800px; */
+    width: 50%;
+    justify-content: space-evenly;
+}
+
+#nav-bar a
+{
+    color: black;
+    text-decoration: none;
+    letter-spacing: 0.3px;
+    font-weight: 700;
+    padding: 24px 0px;
+    border-bottom: 4px solid white;;
+}
+
+#nav-bar a:hover
+{
+    border-bottom: 4px solid #f54e77;
+    /* color: #f54e77; */
+    /* transform: scale(1.1);
+    transition: all 0.2s; */
+
+}
+
+#nav-bar a sup
+{
+    color: #ff3f6c;
+    text-transform: uppercase;
+}
+
+.search-bar
+{
+    min-width: 200px;
+    width: 20%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    background-color: #f5f5f6;
+    border-radius: 10px;
+    
+}
+
+.search-icon
+{
+    background-color: #f5f5f6;
+    height: 20px;
+    padding: 10px;
+    box-sizing: content-box;
+    color: #696e79;
+    font-weight: 400;
+    border-radius: 10px 0px 0px 10px;
+}
+
+.search-input
+{
+    background-color: #f5f5f6;
+    color: #696e79;
+    flex-grow: 1;
+    height: 40px;
+    width: 80%;
+    border: 0;
+    border-radius: 0px 10px 10px 0px;
+}
+
+.search-input:focus
+{
+    outline: 0;
+}
+
+.icons
+{
+    display: flex;
+    width:200px;
+    justify-content: space-evenly;
+    margin:10px;
+   
+}
+
+.icon-container
+{
+    display: flex;
+    align-items: center;
+    flex-direction:column;
+    justify-content: space-between;
+    cursor: pointer;
+    text-decoration: none;
+    color: black
+}
+
+.icon-container:hover
+{
+    color: #f54e77;
+    /* transform: scale(1.2);
+    transition: all 0.2s; */
+}
+
+.cart-icon-container
+{
+    text-decoration: none;
+    position: relative;
+    color: black;
+}
+
+.cart-count
+{
+  position: absolute;
+  z-index: 1;
+  top: -7px;
+  right: -8px;
+  font-size: 12px;
+  background-color: #ff3e6c;
+  color: white;
+  border-radius: 50%;
+  padding: 2px 6px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.js-cart-count
+{
+  visibility: hidden;
+}
+
+
+/*main*/
+
+.banner-container
+{
+    width: 100%;
+    margin-bottom: 20px;
+    overflow:hidden; 
+}
+
+.banner-slider
+{
+    display:flex;
+    width:400%;
+    animation: banneranim 15s infinite;
+}
+
+.banner-slider img
+{
+    width:25%;
+    flex-shrink:0;
+}
+
+@keyframes banneranim
+{
+    0%{transform: translate(0)}
+    15%{transform: translate(0)}
+
+    25%{transform: translate(-25%)}
+    40%{transform: translate(-25%)}
+
+    50%{transform: translate(-50%)}
+    65%{transform: translate(-50%)}
+
+    75%{transform: translate(-75%)}
+    90%{transform: translate(-75%)}
+
+    100%{transform: translate(0%)}
+}
+
+.category-heading
+{
+    font-weight: 700;
+    font-size: 1.8em;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin: 30px;
+}
+
+.category-items
+{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+/* .category:hover
+{
+    transform: scale(1.05);
+    transition: all 0.3s ;
+} */
+
+.offer-heading
+{
+    font-weight: 700;
+    font-size: 1.8em;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin: 30px;
+}
+
+.offer-items
+{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding-bottom: 25px;
+}
+
+/* .offers:hover
+{
+     transform: scale(1.05);
+    transition: all 0.3s;
+} */
+
+/*footer*/
+
+.footer-container
+{
+    padding: 30px 0 40px 0;
+    background-color: #FAFBFC;
+    display:flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.footer-coloumn
+{
+    display:flex;
+    flex-direction: column;
+    margin: 35px;
+}
+
+.footer-coloumn h4
+{
+    padding-bottom: 10px;
+    font-size: 15px;
+}
+
+.footer-coloumn a
+{
+    text-decoration: none;
+    color: grey;
+    text-transform: lowercase;
+    font-size: 15px;
+}
+
+.khatam
+{
+    text-align: center;
+    padding: 30px;
+    color: grey;
+}
